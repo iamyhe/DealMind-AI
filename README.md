@@ -77,7 +77,7 @@ If PowerShell blocks `Activate.ps1`, activate with `.\.venv\Scripts\activate.bat
 
 ## Dataset & Preparation Rules
 
-Source: **eCommerce Events History in Cosmetics Shop** (Oct 2019 – Feb 2020, 5 monthly files, 20,692,840 raw events).
+Source: **[eCommerce Events History in Cosmetics Shop (Kaggle)](https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-cosmetics-shop)** (Oct 2019 – Feb 2020, 5 monthly files, 20,692,840 raw events).
 
 Key data handling decisions (documented in `data/processed/*.json`):
 - **Valid sessions:** Dropped rows with missing/empty `user_session` and excluded 272 multi-user session IDs, leaving 4,535,669 valid sessions.
@@ -93,5 +93,5 @@ Key data handling decisions (documented in `data/processed/*.json`):
 
 1. Clone this repository: `git clone https://github.com/nhahub/NHA-5-158.git`
 2. Enter the folder: `cd NHA-5-158`
-3. Download the Parquet files you need from the shared Google Drive folder (`DealMind_AI_Datasets/01_Modeling_Datasets/`) and place them inside `data/processed/`.
+3. Download the Parquet files you need from the [shared Google Drive folder (`DealMind_AI_Datasets`)](https://drive.google.com/drive/folders/1RJvRpBxirye1x3yfqFnjpQnkECTOBAAp?usp=sharing) and place them inside `data/processed/`.
 4. The SQLite database (`data/dealmind.db`) and audit reports (`data/processed/*.json`) are already included in this repo.
